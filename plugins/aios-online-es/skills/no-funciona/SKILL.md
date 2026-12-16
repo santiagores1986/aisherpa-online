@@ -1,0 +1,41 @@
+---
+name: no-funciona
+description: "Averiguar qué no funciona en su sistema de IA en la app de Claude y arreglarlo, en palabras sencillas: el proyecto, el plugin, los conectores de Google, su carpeta AIOS en Drive. USE WHEN no funciona, se rompió, esto no anda, desaparecieron los comandos, Claude se olvidó de mí, un conector dejó de funcionar, error, ayuda, dejó de funcionar."
+---
+
+# no funciona
+
+La persona no tiene formación técnica. Averigua qué se rompió, explícalo en palabras sencillas y
+arregla lo que sea seguro. Toda la conversación en español y de tú. Si su app de Claude está en
+inglés, los menús se llaman Customize, Plugins, Yours, Discover, Add, Connectors y Projects: nómbralos
+como los vea.
+
+1. Pregunta una sola cosa: «¿Qué notaste y cuándo fue la última vez que funcionó?». Sáltala si ya lo
+   dijo.
+2. Revisa, y anota cada resultado:
+   - **¿Dónde estamos?** ¿Estás dentro de uno de sus proyectos (tienes sus instrucciones)? Si no,
+     escribió en un chat fuera de un proyecto: que abra Projects (el lado de Code, `</>`) y elija el
+     proyecto.
+   - **Plugin:** ¿ves los comandos de AI Sherpa (`/aios-online-es:empezar`, `/aios-online-es:actualizar-contexto`...)?
+     Si no: Personalizar → Plugins (en el lado del chat de la app, el ícono del globo de diálogo) →
+     Tuyos → revisa que **Aios online es** esté ahí. Si no está: Personalizar → Plugins → Descubrir →
+     busca `aios` → Aios online es → Agregar. Si Descubrir no lo muestra, también falta el marketplace:
+     Agregar → Agregar marketplace → Agregar desde un repositorio → `santiagores1986/aisherpa-online` →
+     Sincronizar, y luego Descubrir → Aios online es → Agregar. No necesita cuenta de GitHub; si se abre
+     una página de GitHub, que la cierre.
+   - **Google Drive:** ¿puedes buscar en su Drive? **Google Docs:** ¿puedes leer un Doc? Si falta uno:
+     Personalizar → Conectores → Google Drive o Google Docs → Conectar, y aceptar la pantalla de Google.
+     Una conexión nueva solo llega a los hilos nuevos: que empiece uno.
+   - **Su carpeta AIOS:** ¿existe Mi unidad → AIOS con `empieza-aqui`, `sobre-mi` y `prioridades`
+     adentro? Si falta o se movió, búscala (por título) y dile dónde está; nunca vuelvas a crear
+     archivos que podrían existir en otro lugar.
+   - **¿Desactualizado?** Nuestros comandos mejoran con el tiempo, y las actualizaciones no siempre
+     llegan solas: Personalizar → Plugins → Agregar → Administrar marketplaces → los ⋮ junto a
+     aisherpa-online → Buscar actualizaciones.
+   - **Anthropic:** revisa status.anthropic.com por si hay una caída.
+3. Explica en tres partes cortas: qué se rompió, por qué (di cuándo estás suponiendo), qué sigue
+   funcionando.
+4. Guíala en el arreglo paso a paso, de a un paso. Lo que no puedas arreglar: escribe un mensaje corto
+   que pueda enviarle a Santiago, de AI Sherpa (santiago@aisherpa.me), listo para copiar, con qué se
+   rompió, cuándo y qué mostró cada revisión.
+Nunca le digas que borre un proyecto, un conector o sus archivos para reiniciar algo.

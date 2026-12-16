@@ -10,6 +10,11 @@
       "name": "aios-online",
       "source": "./plugins/aios-online",
       "description": "Your AI system in the Claude app: routines and thinking tools, with your context as Google Docs in your own Drive"
+    },
+    {
+      "name": "aios-online-es",
+      "source": "./plugins/aios-online-es",
+      "description": "Tu sistema de IA en la app de Claude: rutinas y herramientas para pensar, con tu contexto como Documentos de Google en tu propio Drive"
     }
   ]
 }
