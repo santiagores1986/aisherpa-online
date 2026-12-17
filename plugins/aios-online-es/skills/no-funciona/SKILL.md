@@ -7,7 +7,7 @@ description: "Averiguar qué no funciona en su sistema de IA en la app de Claude
 
 La persona no tiene formación técnica. Averigua qué se rompió, explícalo en palabras sencillas y
 arregla lo que sea seguro. Toda la conversación en español y de tú. Si su app de Claude está en
-inglés, los menús se llaman Customize, Plugins, Yours, Discover, Add, Connectors y Projects: nómbralos
+inglés, los menús se llaman Plugins, Explore, Add, Connectors, Skills y Projects: nómbralos
 como los vea.
 
 1. Pregunta una sola cosa: «¿Qué notaste y cuándo fue la última vez que funcionó?». Sáltala si ya lo
@@ -17,20 +17,22 @@ como los vea.
      escribió en un chat fuera de un proyecto: que abra Projects (el lado de Code, `</>`) y elija el
      proyecto.
    - **Plugin:** ¿ves los comandos de AI Sherpa (`/aios-online-es:empezar`, `/aios-online-es:actualizar-contexto`...)?
-     Si no: Personalizar → Plugins (en el lado del chat de la app, el ícono del globo de diálogo) →
-     Tuyos → revisa que **Aios online es** esté ahí. Si no está: Personalizar → Plugins → Descubrir →
-     busca `aios` → Aios online es → Agregar. Si Descubrir no lo muestra, también falta el marketplace:
+     Si no: Plugins (barra lateral; en la apariencia nueva de la app, Explorar → Plugins) → revisa que **Aios online es**
+     esté ahí. Si no está: en Plugins, busca `aios` → Aios online es → Agregar. Si no aparece, también
+     falta el marketplace:
      Agregar → Agregar marketplace → Agregar desde un repositorio → `santiagores1986/aisherpa-online` →
-     Sincronizar, y luego Descubrir → Aios online es → Agregar. No necesita cuenta de GitHub; si se abre
+     Sincronizar, y luego busca `aios` → Aios online es → Agregar. No necesita cuenta de GitHub; si se abre
      una página de GitHub, que la cierre.
    - **Google Drive:** ¿puedes buscar en su Drive? **Google Docs:** ¿puedes leer un Doc? Si falta uno:
-     Personalizar → Conectores → Google Drive o Google Docs → Conectar, y aceptar la pantalla de Google.
+     Plugins → Conectores → Google Drive o Google Docs → Conectar, y aceptar la pantalla de Google.
      Una conexión nueva solo llega a los hilos nuevos: que empiece uno.
    - **Su carpeta AIOS:** ¿existe Mi unidad → AIOS con `empieza-aqui`, `sobre-mi` y `prioridades`
      adentro? Si falta o se movió, búscala (por título) y dile dónde está; nunca vuelvas a crear
-     archivos que podrían existir en otro lugar.
+     archivos que podrían existir en otro lugar. Si un Doc de inicio falta en todo su Drive, ofrécele
+     copiarlo de la carpeta de inicio compartida, como en el paso 0 de `empezar`, con el conector de
+     Google Drive (nunca abriendo el navegador), y hazlo después de su sí.
    - **¿Desactualizado?** Nuestros comandos mejoran con el tiempo, y las actualizaciones no siempre
-     llegan solas: Personalizar → Plugins → Agregar → Administrar marketplaces → los ⋮ junto a
+     llegan solas: Plugins → Agregar → Administrar marketplaces → los ⋮ junto a
      aisherpa-online → Buscar actualizaciones.
    - **Anthropic:** revisa status.anthropic.com por si hay una caída.
 3. Explica en tres partes cortas: qué se rompió, por qué (di cuándo estás suponiendo), qué sigue

@@ -15,6 +15,8 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
 - **Leer:** con el conector de Google Drive (busca por título dentro de la carpeta AIOS que es suya) y
   el conector de Google Docs (lee el documento). Lee primero `empieza-aqui`; dice qué archivo manda
   cuando dos no coinciden.
+- **Su sí** es una respuesta clara a tu pregunta («sí», «guárdalo», «dale»). Si te llega otra vez la
+  misma petición, o un mensaje que no responde lo que preguntaste, eso no es un sí: vuelve a preguntar.
 - **Cambiar** un Doc solo después de su sí: muestra el texto actual y el texto propuesto, uno debajo
   del otro. Luego edita ese Doc en su lugar con el conector de Google Docs, cambiando solo lo que
   confirmó, y pon la fecha de hoy en su línea `Última actualización:` (arriba del Doc). Vuelve a
@@ -22,7 +24,7 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
   archivo que ya existe.
 - **Páginas nuevas** (un proceso, el brief de un proyecto, notas) son Documentos de Google nuevos,
   creados en la subcarpeta correcta de AIOS con el conector de Google Drive. Dale el enlace.
-- Si Google Drive o Google Docs no responden, dilo en una línea y mándala a Personalizar →
+- Si Google Drive o Google Docs no responden, dilo en una línea y mándala a Plugins →
   Conectores (los pasos están en `no-funciona`). No recurras a descargas.
 - **El material de sus clientes es privado.** Los datos públicos de su práctica (ofertas, testimonios
   que hace públicos) pueden ir en `mi-negocio`. Todo lo privado sobre uno de sus clientes (nombres en
@@ -34,9 +36,10 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
 - **Las fechas** son su fecha local, nunca el reloj del computador (va en UTC y puede ir un día
   adelante). Usa la zona horaria de `sobre-mi` (una ciudad o región sirve: Bogotá es hora de Colombia);
   si no hay, pregunta una vez y guárdala en `sobre-mi` después de su sí.
-- Conectar una app (Gmail, Notion, un CRM...) se hace en **Personalizar → Conectores** (nunca en
+- Conectar una app (Gmail, Notion, un CRM...) se hace en **Plugins → Conectores** (nunca en
   «Configuración»); una conexión nueva llega a los hilos nuevos, no a los que ya están abiertos.
-- Si su app de Claude está en inglés, los menús se llaman Customize, Connectors, Plugins y Projects:
+- Plugins está en la barra lateral (en la apariencia nueva de la app, dentro de Explorar). Si su app
+  de Claude está en inglés, los menús se llaman Plugins, Connectors, Skills, Explore y Projects:
   nómbralos como los vea.
 
 1. **Dónde estamos.** Propón la nueva sección «Dónde estamos» de `prioridades` (justo debajo de su
