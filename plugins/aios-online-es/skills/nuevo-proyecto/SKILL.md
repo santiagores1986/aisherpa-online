@@ -69,7 +69,7 @@ Luego, sin más preguntas:
   clic en Crear proyecto (Create project). 4. Haz clic en el engranaje arriba del proyecto (Configuración del proyecto, Project
   settings) → General → haz clic dentro de Instrucciones del proyecto (Project instructions) → pega →
   Guardar cambios (Save changes). 5. Cierra la configuración y haz la
-  primera pregunta. (Si su app está en inglés, los botones dicen Copy, Projects, New project, Create project,
+  primera pregunta. (Si su app está en inglés, los botones dicen Copy, Projects, New, Create project,
   Project settings, General, Project instructions y Save changes.)
 - **Prioridades.** Propón la línea del proyecto nuevo en `prioridades` y escríbela después de su sí.
 Termina en una línea: qué quedó listo y lo primero que conviene preguntar dentro del proyecto nuevo.
