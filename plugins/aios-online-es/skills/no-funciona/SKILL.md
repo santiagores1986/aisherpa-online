@@ -14,10 +14,10 @@ como los vea.
    dijo.
 2. Revisa, y anota cada resultado:
    - **¿Dónde estamos?** ¿Estás dentro de uno de sus proyectos (tienes sus instrucciones)? Si no,
-     escribió en un chat fuera de un proyecto: que abra Projects (barra lateral) y elija el
+     escribió en un chat fuera de un proyecto: que abra Projects (barra lateral; Proyectos si su app está en español) y elija el
      proyecto.
    - **Plugin:** ¿ves los comandos de AI Sherpa (`/aios-online-es:empezar`, `/aios-online-es:actualizar-contexto`...)?
-     Si no: Plugins (barra lateral; en la apariencia nueva de la app, Explorar → Plugins) → revisa que **Aios online es**
+     Si no: Plugins (barra lateral; si no aparece, dentro de Explorar) → revisa que **Aios online es**
      esté ahí. Si no está: en Plugins, busca `aios` → Aios online es → Agregar. Si no aparece, también
      falta el marketplace:
      Agregar → Agregar marketplace → Agregar desde un repositorio → `santiagores1986/aisherpa-online` →
@@ -28,9 +28,12 @@ como los vea.
      Una conexión nueva solo llega a los hilos nuevos: que empiece uno.
    - **Su carpeta AIOS:** ¿existe Mi unidad → AIOS con `empieza-aqui`, `sobre-mi` y `prioridades`
      adentro? Si falta o se movió, búscala (por título) y dile dónde está; nunca vuelvas a crear
-     archivos que podrían existir en otro lugar. Si un Doc de inicio falta en todo su Drive, ofrécele
-     copiarlo de la carpeta de inicio compartida, como en el paso 0 de `empezar`, con el conector de
-     Google Drive (nunca abriendo el navegador), y hazlo después de su sí.
+     archivos que podrían existir en otro lugar. Si un Doc de inicio falta en todo su Drive, o solo está
+     en la papelera, arréglalo tú: el conector de Google Drive no puede sacar archivos de la papelera,
+     así que ofrécele una copia nueva de la carpeta de inicio compartida, como en el paso 0 de
+     `empezar` (si la copia de la papelera tiene sus cambios, ofrécele un Doc nuevo con ese texto), y
+     hazlo después de su sí, con el conector de Google Drive, nunca abriendo el navegador. No la mandes
+     a la papelera a restaurarlo; menciónalo solo si lo pregunta.
    - **¿Desactualizado?** Nuestros comandos mejoran con el tiempo, y las actualizaciones no siempre
      llegan solas: Plugins → Agregar → Administrar marketplaces → los ⋮ junto a
      aisherpa-online → Buscar actualizaciones.

@@ -12,7 +12,7 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
    - **Where are we?** Are you inside one of their projects (you have its Instructions)? If not, they
      typed in a chat outside a project: open Projects (left sidebar) and pick the project.
    - **Plugin:** can you see the AI Sherpa commands (`/aios-online:start`, `/aios-online:remember`...)?
-     If not: Plugins (left sidebar; in the app's new look, Explore → Plugins) → check that **Aios online**
+     If not: Plugins (left sidebar; if it isn't there, inside Explore) → check that **Aios online**
      is listed under Your plugins. If it isn't: in Plugins, search `aios` → Aios online → Add. If it
      doesn't show up, the marketplace is missing too: Add → Add marketplace → Add from a repository →
      `santiagores1986/aisherpa-online` → Sync, then open Aios online → Add. No GitHub
@@ -22,9 +22,12 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
      connection only reaches new threads: start a new one.
    - **Their AIOS folder:** does My Drive → AIOS exist with `start-here`, `about-me` and `priorities`
      inside? If it's missing or moved, find it (search by title) and tell them where it is; never
-     recreate files that might exist elsewhere. If a starter Doc is missing from their whole Drive,
-     offer to copy it from the shared starter folder, as in step 0 of `start`, with the Google Drive
-     connector (never by opening the browser), and do it after their yes.
+     recreate files that might exist elsewhere. If a starter Doc is missing from their whole Drive, or
+     is only in the Trash, you fix it yourself: the Google Drive connector can't take files out of the
+     Trash, so offer a fresh copy from the shared starter folder, as in step 0 of `start` (if the
+     trashed copy holds their edits, offer a new Doc with that copy's text instead), and do it after
+     their yes, with the Google Drive connector, never by opening the browser. Don't send them to the
+     Trash to restore it; mention it only if they ask.
    - **Out of date?** Our commands get better over time, and updates don't always arrive on their own:
      Plugins → Add → Manage marketplaces → the ⋮ on the aisherpa-online card → Check for updates.
    - **Anthropic:** check status.anthropic.com for an outage.

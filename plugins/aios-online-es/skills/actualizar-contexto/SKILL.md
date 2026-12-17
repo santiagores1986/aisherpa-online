@@ -42,14 +42,15 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
   compartidos ni en `notas`.
 - La biblioteca del proyecto puede tener copias viejas de estos archivos. La que cuenta es la carpeta
   de Drive.
-- Antes de responder sobre sus reglas, fechas o datos, vuelve a leer ahora el Doc que lo dice, aunque
-  ya lo hayas leído en este hilo: otro proyecto pudo cambiarlo.
+- Nunca respondas sobre su agenda, disponibilidad, reglas, preferencias, personas o cifras con lo que
+  recuerdas de este hilo: abre primero el Doc que lo tiene, cada vez, aunque lo hayas leído hace un
+  minuto. Sus otros proyectos cambian estos Docs.
 - **Las fechas** son su fecha local, nunca el reloj del computador (va en UTC y puede ir un día
   adelante). Usa la zona horaria de `sobre-mi` (una ciudad o región sirve: Bogotá es hora de Colombia);
   si no hay, pregunta una vez y guárdala en `sobre-mi` después de su sí.
 - Conectar una app (Gmail, Notion, un CRM...) se hace en **Plugins → Conectores** (nunca en
   «Configuración»); una conexión nueva llega a los hilos nuevos, no a los que ya están abiertos.
-- Plugins está en la barra lateral (en la apariencia nueva de la app, dentro de Explorar). Si su app
+- Plugins está en la barra lateral (si no lo ve ahí, está dentro de Explorar). Si su app
   de Claude está en inglés, los menús se llaman Plugins, Connectors, Skills, Explore y Projects:
   nómbralos como los vea.
 

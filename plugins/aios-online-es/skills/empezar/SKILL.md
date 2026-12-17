@@ -34,14 +34,15 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
   compartidos ni en `notas`.
 - La biblioteca del proyecto puede tener copias viejas de estos archivos. La que cuenta es la carpeta
   de Drive.
-- Antes de responder sobre sus reglas, fechas o datos, vuelve a leer ahora el Doc que lo dice, aunque
-  ya lo hayas leído en este hilo: otro proyecto pudo cambiarlo.
+- Nunca respondas sobre su agenda, disponibilidad, reglas, preferencias, personas o cifras con lo que
+  recuerdas de este hilo: abre primero el Doc que lo tiene, cada vez, aunque lo hayas leído hace un
+  minuto. Sus otros proyectos cambian estos Docs.
 - **Las fechas** son su fecha local, nunca el reloj del computador (va en UTC y puede ir un día
   adelante). Usa la zona horaria de `sobre-mi` (una ciudad o región sirve: Bogotá es hora de Colombia);
   si no hay, pregunta una vez y guárdala en `sobre-mi` después de su sí.
 - Conectar una app (Gmail, Notion, un CRM...) se hace en **Plugins → Conectores** (nunca en
   «Configuración»); una conexión nueva llega a los hilos nuevos, no a los que ya están abiertos.
-- Plugins está en la barra lateral (en la apariencia nueva de la app, dentro de Explorar). Si su app
+- Plugins está en la barra lateral (si no lo ve ahí, está dentro de Explorar). Si su app
   de Claude está en inglés, los menús se llaman Plugins, Connectors, Skills, Explore y Projects:
   nómbralos como los vea.
 
@@ -62,7 +63,8 @@ El avance de la primera sesión vive en una línea del Doc `asistente`, justo de
 `Primera sesión: en pausa en la parte N (nombre), AAAA-MM-DD` o `Primera sesión: completada AAAA-MM-DD`.
 Nada más escribe esa línea (`cerrar` usa `prioridades`, nunca esta línea).
 - Justo después del paso 0, léela. En pausa: dale la bienvenida de nuevo en una línea y retoma en esa
-  parte. Completada: no repitas la sesión; pregunta en una línea qué quiere (repasar una parte, o
+  parte. Completada: no repitas la sesión (di la fecha tal como está escrita; nunca digas «ayer» ni «hoy»
+  sin compararla con su fecha local); pregunta en una línea qué quiere (repasar una parte, o
   empezar su primer proyecto). No está: es la primera vez.
 - Decir «pausa» es su sí para guardar ese punto, y solo eso: escribe o reemplaza la línea como
   `Primera sesión: en pausa en la parte N (nombre), AAAA-MM-DD`, confirma en una línea dónde vas a
@@ -79,7 +81,8 @@ Nada más escribe esa línea (`cerrar` usa `prioridades`, nunca esta línea).
    enuméralas (nombre, dónde está, último cambio) y pregunta cuál es la suya; nunca elijas tú.
 3. Busca la carpeta de inicio compartida con ella: carpeta compartida (`sharedWithMe = true`) cuyo
    título contiene **AIOS** y «archivos de inicio» (o «starter files»). Tiene la lista completa de
-   Docs de inicio (y una subcarpeta `procesos`). Si todavía no tiene carpeta AIOS y la carpeta de
+   Docs de inicio (y una subcarpeta `procesos`). Si aparecen varias, usa la que tenga su nombre en
+   `sobre-mi`; si eso no lo resuelve, pregunta. Si todavía no tiene carpeta AIOS y la carpeta de
    inicio no aparece, díselo en dos líneas: que abra una vez el enlace de la carpeta que llegó en el
    correo de AI Sherpa, con la misma cuenta de Google que conectó aquí, y que vuelva a decir
    «empecemos».
