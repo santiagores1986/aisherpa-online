@@ -10,21 +10,23 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
 1. Ask one thing: "What did you notice, and when did it last work?" Skip it if they already said.
 2. Check, and note each result:
    - **Where are we?** Are you inside one of their projects (you have its Instructions)? If not, they
-     typed in a chat outside a project: open Projects (the Code side, `</>`) and pick the project.
+     typed in a chat outside a project: open Projects (left sidebar) and pick the project.
    - **Plugin:** can you see the AI Sherpa commands (`/aios-online:start`, `/aios-online:remember`...)?
-     If not: Customize → Plugins (on the chat side of the app, the speech-bubble icon) → Yours → check that
-     **Aios online** is there. If it isn't: Customize → Plugins → Discover → search `aios` → Aios online →
-     Add. If Discover doesn't list it, the marketplace is missing too: Add → Add marketplace → Add from a
-     repository → `santiagores1986/aisherpa-online` → Sync, then Discover → Aios online → Add. No GitHub
+     If not: Plugins (left sidebar; in the app's new look, Explore → Plugins) → check that **Aios online**
+     is listed under Your plugins. If it isn't: in Plugins, search `aios` → Aios online → Add. If it
+     doesn't show up, the marketplace is missing too: Add → Add marketplace → Add from a repository →
+     `santiagores1986/aisherpa-online` → Sync, then open Aios online → Add. No GitHub
      account is needed; if a GitHub page opens, close it.
    - **Google Drive:** can you search their Drive? **Google Docs:** can you read a Doc? A missing one:
-     Customize → Connectors → Google Drive or Google Docs → Connect, accept Google's screen. A new
+     Plugins → Connectors → Google Drive or Google Docs → Connect, accept Google's screen. A new
      connection only reaches new threads: start a new one.
    - **Their AIOS folder:** does My Drive → AIOS exist with `start-here`, `about-me` and `priorities`
      inside? If it's missing or moved, find it (search by title) and tell them where it is; never
-     recreate files that might exist elsewhere.
+     recreate files that might exist elsewhere. If a starter Doc is missing from their whole Drive,
+     offer to copy it from the shared starter folder, as in step 0 of `start`, with the Google Drive
+     connector (never by opening the browser), and do it after their yes.
    - **Out of date?** Our commands get better over time, and updates don't always arrive on their own:
-     Customize → Plugins → Add → Manage marketplaces → the ⋮ next to aisherpa-online → Check for updates.
+     Plugins → Add → Manage marketplaces → the ⋮ on the aisherpa-online card → Check for updates.
    - **Anthropic:** check status.anthropic.com for an outage.
 3. Explain in three short parts: what broke, why (say when you're guessing), what still works.
 4. Walk them through the fix step by step, one step at a time. Anything you can't fix: write a short

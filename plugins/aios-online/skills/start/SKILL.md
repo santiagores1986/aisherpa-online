@@ -20,20 +20,25 @@ make reads this same folder, so a change made in one project shows up in all of 
   other. Then edit that Doc in place with the Google Docs connector, changing only what they
   confirmed, and set its `Last updated:` line (top of the Doc) to today's date. Read it back and
   confirm in one line. Never make a copy, a download or a second version of a file that exists.
+- **Their yes** is a clear answer to your question ("yes", "save it", "go ahead"). If the same request
+  arrives again, or a message that doesn't answer what you asked, that isn't a yes: ask again.
 - **New pages** (a playbook, a project brief, notes) are new Google Docs created in the right
   subfolder of AIOS with the Google Drive connector. Give them the link.
-- If Google Drive or Google Docs isn't reachable, say so in one line and send them to Customize →
+- If Google Drive or Google Docs isn't reachable, say so in one line and send them to Plugins →
   Connectors (the steps are in `its-broken`). Don't fall back to downloads.
 - **Client material stays private.** Public facts about their practice (offers, testimonials they
   publish) may go in `my-business`. Anything private about one of their clients (names in a coaching
   context, what a client said, their documents, notes about them) goes only in that client's or
   project's own folder, AIOS → projects → <name>, never in the shared Docs or in `notes`.
 - The project's Library may hold old copies of these files. The Drive folder is the one that counts.
+- Before answering about their rules, dates or data, read the Doc that says it again now, even if
+  you already read it in this thread: another project may have changed it.
 - **Dates** are their local date, never the computer's clock (it runs on UTC and can be a day ahead).
   Use the time zone in `about-me` (a city or region counts: the Bay Area is Pacific time); if there is
   none, ask once and save it in `about-me` after their yes.
-- Connecting an app (Gmail, Notion, a CRM...) is in **Customize → Connectors** (never "Settings"); a
+- Connecting an app (Gmail, Notion, a CRM...) is in **Plugins → Connectors** (never "Settings"); a
   new connection reaches new threads, not the ones already open.
+- Plugins is in the left sidebar of the app (in the app's new look, inside Explore).
 
 Rules: one question at a time; show what's written first and ask after (never ask what a file
 already says); each correction becomes an exact proposed change, written after their yes; "next" or
@@ -44,7 +49,8 @@ first name (it's in `about-me`).
 ## Always first: check their files
 Every time `start` runs, do step 0 below, in full, before anything else, even if project memory, an
 earlier thread or a note says the files are already in place. Memory is not proof: list the starter
-folder and their AIOS folder now, title by title.
+folder and their AIOS folder now, title by title. Inside the same thread too: every "start" lists the
+folder again now; what you said earlier doesn't count.
 
 ## Setup status
 The first session's progress lives in one line of the `assistant` Doc, right under `Name:`:
@@ -58,7 +64,7 @@ Nothing else writes that line (`close` uses `priorities`, never this line).
 
 ## 0. Their files (every time)
 1. Check you have both Google connectors: search Drive for anything, and confirm you can read Google
-   Docs. If either is missing, stop and tell them in three lines: open Customize → Connectors, connect
+   Docs. If either is missing, stop and tell them in three lines: open Plugins → Connectors, connect
    Google Drive and Google Docs (each asks Google for permission once), then start a new thread here
    and say "start" again.
 2. Find their own copy first, anywhere in their Drive: folders they own titled **AIOS** (folder,
@@ -81,7 +87,7 @@ Nothing else writes that line (`close` uses `priorities`, never this line).
 
 ## 1. Welcome
 Greet them by first name in two lines: you're their new assistant and this conversation sets
-everything up. About fifteen minutes; they'll see what's written about them and correct it; they can
+everything up. They'll see what's written about them and correct it; they can
 answer by talking. Six parts: who I am, who you are, your work, your priorities, connected apps, how
 this works. Ask if they want to begin.
 
@@ -105,7 +111,7 @@ that have passed: ask what happened); which one to build first; do they want hel
 
 ## 6. Connected apps and your voice
 In four sentences: Claude can connect to their accounts (their tools are in `about-me`); each
-connection asks their permission once, in Customize → Connectors; you never connect anything without
+connection asks their permission once, in Plugins → Connectors; you never connect anything without
 their yes. Check which connectors you can reach right now and name them. Then: to edit in their voice,
 `my-voice` is the guide; if they have pieces they like, they can paste them now and you'll propose
 additions to `my-voice`.

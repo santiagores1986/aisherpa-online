@@ -14,7 +14,7 @@ como los vea.
    dijo.
 2. Revisa, y anota cada resultado:
    - **¿Dónde estamos?** ¿Estás dentro de uno de sus proyectos (tienes sus instrucciones)? Si no,
-     escribió en un chat fuera de un proyecto: que abra Projects (el lado de Code, `</>`) y elija el
+     escribió en un chat fuera de un proyecto: que abra Projects (barra lateral) y elija el
      proyecto.
    - **Plugin:** ¿ves los comandos de AI Sherpa (`/aios-online-es:empezar`, `/aios-online-es:actualizar-contexto`...)?
      Si no: Plugins (barra lateral; en la apariencia nueva de la app, Explorar → Plugins) → revisa que **Aios online es**
