@@ -34,10 +34,12 @@ como los vea.
      archivos que podrían existir en otro lugar. Si un Doc de inicio falta en todo su Drive, o solo está
      en la papelera, arréglalo tú: el conector de Google Drive no puede sacar archivos de la papelera,
      así que ofrécele una copia nueva de la carpeta de inicio compartida, como en el paso 0 de
-     `empezar` (si la copia de la papelera tiene sus cambios, ofrécele un Doc nuevo con ese texto).
-     Pregúntale en una línea y detente: haz la copia solo después de su sí, con el conector de Google
-     Drive, nunca abriendo el navegador. No la mandes a la papelera ni al panel de Actividad de Drive;
-     menciona la papelera solo si lo pregunta.
+     `empezar` (si la copia de la papelera tiene sus cambios, usa ese texto), con el conector de Google
+     Drive, nunca abriendo el navegador. Una copia no sobrescribe nada, así que, como en `empezar`, no
+     necesitas su sí: hazlo y dile en una línea qué volviste a poner y de dónde. Pregunta primero solo
+     cuando dos versiones no coinciden (la copia de la papelera tiene cambios que la de inicio no
+     tiene): ofrécele A su texto editado, B la copia limpia de inicio, y espera. No la mandes a la
+     papelera ni al panel de Actividad de Drive; menciona la papelera solo si lo pregunta.
    - **¿Desactualizado?** Nuestros comandos mejoran con el tiempo, y las actualizaciones no siempre
      llegan solas: Plugins → Agregar → Administrar marketplaces → los ⋮ junto a
      aisherpa-online → Buscar actualizaciones.

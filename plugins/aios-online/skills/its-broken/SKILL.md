@@ -28,10 +28,12 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
      recreate files that might exist elsewhere. If a starter Doc is missing from their whole Drive, or
      is only in the Trash, you fix it yourself: the Google Drive connector can't take files out of the
      Trash, so offer a fresh copy from the shared starter folder, as in step 0 of `start` (if the
-     trashed copy holds their edits, offer a new Doc with that copy's text instead). Ask in one line
-     and stop: make the copy only after their yes, with the Google Drive connector, never by opening
-     the browser. Don't send them to the Trash or to Drive's Activity panel; mention the Trash only if
-     they ask.
+     trashed copy holds their edits, use that copy's text instead), with the Google Drive connector,
+     never by opening the browser. A copy never overwrites anything, so, as in `start`, you don't need
+     their yes: do it and tell them in one line what you put back and from where. Ask first only when
+     two versions differ (the trashed copy has edits the starter doesn't): offer A their edited text,
+     B the clean starter, and wait. Don't send them to the Trash or to Drive's Activity panel; mention
+     the Trash only if they ask.
    - **Out of date?** Our commands get better over time, and updates don't always arrive on their own:
      Plugins → Add → Manage marketplaces → the ⋮ on the aisherpa-online card → Check for updates.
    - **Anthropic:** check status.anthropic.com for an outage.
