@@ -7,7 +7,10 @@ description: "Find out what isn't working in their AI system in the Claude app a
 
 They're not an engineer. Find what broke, explain it plainly, and fix what's safe.
 
-1. Ask one thing: "What did you notice, and when did it last work?" Skip it if they already said.
+1. First of all, before any other check: if you are not inside one of their projects (you don't
+   have its Instructions), say so in the first line of your answer: they're in a chat outside their
+   project; open Projects (left sidebar) and pick it. Then ask one thing: "What did you notice, and
+   when did it last work?" Skip it if they already said.
 2. Check, and note each result:
    - **Where are we?** Are you inside one of their projects (you have its Instructions)? If not, they
      typed in a chat outside a project: open Projects (left sidebar) and pick the project.
@@ -25,9 +28,10 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
      recreate files that might exist elsewhere. If a starter Doc is missing from their whole Drive, or
      is only in the Trash, you fix it yourself: the Google Drive connector can't take files out of the
      Trash, so offer a fresh copy from the shared starter folder, as in step 0 of `start` (if the
-     trashed copy holds their edits, offer a new Doc with that copy's text instead), and do it after
-     their yes, with the Google Drive connector, never by opening the browser. Don't send them to the
-     Trash to restore it; mention it only if they ask.
+     trashed copy holds their edits, offer a new Doc with that copy's text instead). Ask in one line
+     and stop: make the copy only after their yes, with the Google Drive connector, never by opening
+     the browser. Don't send them to the Trash or to Drive's Activity panel; mention the Trash only if
+     they ask.
    - **Out of date?** Our commands get better over time, and updates don't always arrive on their own:
      Plugins → Add → Manage marketplaces → the ⋮ on the aisherpa-online card → Check for updates.
    - **Anthropic:** check status.anthropic.com for an outage.

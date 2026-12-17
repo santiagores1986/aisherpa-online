@@ -72,7 +72,7 @@ Then, without more questions:
   (show what's there); otherwise make the folder and a Google Doc `brief`: goal, for whom, deliverable,
   sources, deadline. What you don't know stays "pending". Give them the link.
 - **Steps**, numbered, exactly: 1. Click Copy on the Instructions block. 2. In the Claude app, click
-  Projects (left sidebar) → New project. 3. Type the name; "What do you want to work on?" is optional (one
+  Projects (left sidebar) → New (it may read New project). 3. Type the name; "What do you want to work on?" is optional (one
   sentence a person would understand); leave Context empty; click Create project. 4. Click the gear at
   the top of the project (Project settings) → General → click inside Project instructions → paste →
   Save changes. 5. Close the settings

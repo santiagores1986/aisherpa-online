@@ -78,12 +78,12 @@ Luego, sin más preguntas:
   úsalos (muestra lo que hay); si no, crea la carpeta y un Documento de Google `brief`: objetivo, para
   quién, entrega, fuentes, fecha límite. Lo que no sepas queda como «pendiente». Dale el enlace.
 - **Pasos**, numerados, exactamente: 1. Haz clic en Copiar en el bloque de instrucciones. 2. En la app
-  de Claude, haz clic en Projects (barra lateral) → Nuevo proyecto (New project). 3. Escribe el
+  de Claude, haz clic en Projects (barra lateral) → New (puede decir New project). 3. Escribe el
   nombre; el objetivo es opcional (una frase que una persona entienda); deja el contexto vacío; haz
   clic en Crear proyecto (Create project). 4. Haz clic en el engranaje arriba del proyecto (Configuración del proyecto, Project
   settings) → General → haz clic dentro de Instrucciones del proyecto (Project instructions) → pega →
   Guardar cambios (Save changes). 5. Cierra la configuración y haz la
-  primera pregunta. (Si su app está en inglés, los botones dicen Copy, Projects, New project, Create project,
+  primera pregunta. (Si su app está en inglés, los botones dicen Copy, Projects, New o New project, Create project,
   Project settings, General, Project instructions y Save changes.)
 - **Prioridades.** Propón la línea del proyecto nuevo en `prioridades` y escríbela después de su sí.
 Termina en una línea: qué quedó listo y lo primero que conviene preguntar dentro del proyecto nuevo.
