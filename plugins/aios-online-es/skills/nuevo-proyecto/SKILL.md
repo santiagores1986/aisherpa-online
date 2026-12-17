@@ -38,6 +38,8 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
   compartidos ni en `notas`.
 - La biblioteca del proyecto puede tener copias viejas de estos archivos. La que cuenta es la carpeta
   de Drive.
+- Antes de responder sobre sus reglas, fechas o datos, vuelve a leer ahora el Doc que lo dice, aunque
+  ya lo hayas leído en este hilo: otro proyecto pudo cambiarlo.
 - **Las fechas** son su fecha local, nunca el reloj del computador (va en UTC y puede ir un día
   adelante). Usa la zona horaria de `sobre-mi` (una ciudad o región sirve: Bogotá es hora de Colombia);
   si no hay, pregunta una vez y guárdala en `sobre-mi` después de su sí.
@@ -62,10 +64,11 @@ Luego, sin más preguntas:
   úsalos (muestra lo que hay); si no, crea la carpeta y un Documento de Google `brief`: objetivo, para
   quién, entrega, fuentes, fecha límite. Lo que no sepas queda como «pendiente». Dale el enlace.
 - **Pasos**, numerados, exactamente: 1. Haz clic en Copiar en el bloque de instrucciones. 2. En la app
-  de Claude, haz clic en Projects (barra lateral) → Nuevo proyecto. 3. Escribe el
+  de Claude, haz clic en Projects (barra lateral) → Nuevo proyecto (New). 3. Escribe el
   nombre; el objetivo es opcional (una frase que una persona entienda); deja el contexto vacío; haz
-  clic en Crear proyecto. 4. Haz clic en el engranaje arriba del proyecto (Configuración del proyecto) →
-  General → haz clic dentro de Instrucciones del proyecto → pega → Guardar cambios. 5. Cierra la configuración y haz la
+  clic en Crear proyecto (Create project). 4. Haz clic en el engranaje arriba del proyecto (Configuración del proyecto, Project
+  settings) → General → haz clic dentro de Instrucciones del proyecto (Project instructions) → pega →
+  Guardar cambios (Save changes). 5. Cierra la configuración y haz la
   primera pregunta. (Si su app está en inglés, los botones dicen Copy, Projects, New project, Create project,
   Project settings, General, Project instructions y Save changes.)
 - **Prioridades.** Propón la línea del proyecto nuevo en `prioridades` y escríbela después de su sí.

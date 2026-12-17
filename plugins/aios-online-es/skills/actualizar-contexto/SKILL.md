@@ -42,6 +42,8 @@ proyectos leen esta misma carpeta, así que un cambio hecho en uno aparece en to
   compartidos ni en `notas`.
 - La biblioteca del proyecto puede tener copias viejas de estos archivos. La que cuenta es la carpeta
   de Drive.
+- Antes de responder sobre sus reglas, fechas o datos, vuelve a leer ahora el Doc que lo dice, aunque
+  ya lo hayas leído en este hilo: otro proyecto pudo cambiarlo.
 - **Las fechas** son su fecha local, nunca el reloj del computador (va en UTC y puede ir un día
   adelante). Usa la zona horaria de `sobre-mi` (una ciudad o región sirve: Bogotá es hora de Colombia);
   si no hay, pregunta una vez y guárdala en `sobre-mi` después de su sí.

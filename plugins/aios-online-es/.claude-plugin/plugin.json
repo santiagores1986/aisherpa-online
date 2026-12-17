@@ -1,6 +1,6 @@
 {
   "name": "aios-online-es",
-  "version": "1.0.0-rc2",
+  "version": "1.0.0-rc3",
   "description": "Tu sistema de IA en la app de Claude, por AI Sherpa: primera sesión, cerrar, actualizar contexto, nuevo proyecto, no funciona, y herramientas para pensar (investigar, pensar, teach, humanize, bro, waitwhat, extraer proceso, después de la llamada, extraer ideas). Tu contexto vive como Documentos de Google en tu propio Drive.",
   "author": {
     "name": "AI Sherpa",
