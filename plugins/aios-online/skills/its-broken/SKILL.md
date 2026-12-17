@@ -33,7 +33,8 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
      their yes: do it and tell them in one line what you put back and from where. Ask first only when
      two versions differ (the trashed copy has edits the starter doesn't): offer A their edited text,
      B the clean starter, and wait. The Google Drive connector can read a trashed file: open it by its
-     id (read its content) and compare; never assume you can't. If that read really fails, say so,
+     id (read its content) and compare; never assume you can't. Compare every time, even if the same
+     Doc went missing before. If that read really fails, say so,
      put the clean starter back, and tell them their edits are still in the trashed copy. Don't send them to the Trash or to Drive's Activity panel; mention
      the Trash only if they ask.
    - **Out of date?** Our commands get better over time, and updates don't always arrive on their own:
