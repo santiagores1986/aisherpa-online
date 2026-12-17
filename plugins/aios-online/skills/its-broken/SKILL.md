@@ -32,7 +32,9 @@ They're not an engineer. Find what broke, explain it plainly, and fix what's saf
      never by opening the browser. A copy never overwrites anything, so, as in `start`, you don't need
      their yes: do it and tell them in one line what you put back and from where. Ask first only when
      two versions differ (the trashed copy has edits the starter doesn't): offer A their edited text,
-     B the clean starter, and wait. Don't send them to the Trash or to Drive's Activity panel; mention
+     B the clean starter, and wait. The Google Drive connector can read a trashed file: open it by its
+     id (read its content) and compare; never assume you can't. If that read really fails, say so,
+     put the clean starter back, and tell them their edits are still in the trashed copy. Don't send them to the Trash or to Drive's Activity panel; mention
      the Trash only if they ask.
    - **Out of date?** Our commands get better over time, and updates don't always arrive on their own:
      Plugins → Add → Manage marketplaces → the ⋮ on the aisherpa-online card → Check for updates.

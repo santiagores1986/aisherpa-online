@@ -38,7 +38,10 @@ como los vea.
      Drive, nunca abriendo el navegador. Una copia no sobrescribe nada, así que, como en `empezar`, no
      necesitas su sí: hazlo y dile en una línea qué volviste a poner y de dónde. Pregunta primero solo
      cuando dos versiones no coinciden (la copia de la papelera tiene cambios que la de inicio no
-     tiene): ofrécele A su texto editado, B la copia limpia de inicio, y espera. No la mandes a la
+     tiene): ofrécele A su texto editado, B la copia limpia de inicio, y espera. El conector de Google
+     Drive sí puede leer un archivo de la papelera: ábrelo por su id (lee su contenido) y compara; nunca
+     supongas que no puedes. Si esa lectura de verdad falla, dilo, vuelve a poner la copia limpia y
+     dile que sus cambios siguen en la copia de la papelera. No la mandes a la
      papelera ni al panel de Actividad de Drive; menciona la papelera solo si lo pregunta.
    - **¿Desactualizado?** Nuestros comandos mejoran con el tiempo, y las actualizaciones no siempre
      llegan solas: Plugins → Agregar → Administrar marketplaces → los ⋮ junto a
